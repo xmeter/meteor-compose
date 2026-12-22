@@ -1,0 +1,21 @@
+numpy>=1.24
+opencv-python>=4.8
+scipy>=1.10
+Pillow>=10.0
+# 相机 RAW 解码（Sony ARW / Canon CR2,CR3 / Nikon NEF / Fuji RAF / DNG / ORF / RW2 等）
+rawpy>=0.19
+# Apple HEIC / HEIF / AVIF 解码
+pillow-heif>=0.18
+# 16-bit / 32-bit 浮点及压缩 TIFF 解码（PixInsight / DSS / Photoshop 导出）
+tifffile>=2024.2
+imagecodecs>=2024.1
+# RAW / TIFF / JPEG 完整 EXIF 元数据（拍摄时间与 35mm 等效焦距）
+exifread>=3.0
+# Photoshop PSD 背景图/蒙版读取
+psd-tools>=1.9
+# 天文 FITS 格式读取（Siril / PixInsight / 天文相机）
+astropy>=6.0
+# 跨平台桌面界面 (macOS / Windows)
+PySide6>=6.7
+# 桌面应用打包
+pyinstaller>=6.0
